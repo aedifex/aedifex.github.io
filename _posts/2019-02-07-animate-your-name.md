@@ -3,6 +3,7 @@ layout:     post
 title:      "Animate Your Name"
 date:       2019-02-07
 author:     "Christopher Black"
+thumbnail-img: /assets/img/animate-thumb.jpg
 js:
   - "/assets/js/animate-your-name/alphabet.js"
   - "/assets/js/animate-your-name/bubbles.js"
