@@ -2,6 +2,7 @@
 layout: post
 title: What’s holding you back?
 author: "Christopher Black"
+thumbnail-img: /assets/img/held-back-thumb.jpg
 tags: [inspiration]
 ---
 
