@@ -3,6 +3,7 @@ layout: post
 title: "Becoming CircleCI's first solutions architect"
 subtitle: "On being the first one in the room"
 author: "Christopher Black"
+thumbnail-img: /assets/img/circleci-thumb.jpg
 tags: [circleci, career, pre-sales, ci-cd]
 ---
 
