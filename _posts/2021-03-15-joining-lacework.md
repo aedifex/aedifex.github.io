@@ -3,6 +3,8 @@ layout: post
 title: "Joining Lacework"
 subtitle: "From shipping code to securing it"
 author: "Christopher Black"
+thumbnail-img: /assets/img/lacework-thumb.jpg
+share-img: /assets/img/lacework-diagram.png
 tags: [lacework, security, cloud-security, career]
 ---
 
