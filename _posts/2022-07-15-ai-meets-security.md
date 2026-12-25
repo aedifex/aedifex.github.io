@@ -3,6 +3,7 @@ layout: post
 title: "Where AI meets security"
 subtitle: "Security as a data problem"
 author: "Christopher Black"
+thumbnail-img: /assets/img/ai-security-thumb.jpg
 tags: [ai, security, machine-learning, lacework, cloud-security]
 ---
 
