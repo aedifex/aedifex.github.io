@@ -3,6 +3,7 @@ layout: post
 title: $ terraform init
 subtitle: Part 1/3
 author: "Christopher Black"
+thumbnail-img: /assets/img/terraform-init-thumb.jpg
 tags: [programming, inspiration, infrastructure, devops]
 ---
 
