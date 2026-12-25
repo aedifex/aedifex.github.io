@@ -3,6 +3,7 @@ layout: post
 title: "Joining Harness"
 subtitle: "Back to software delivery"
 author: "Christopher Black"
+thumbnail-img: /assets/img/harness-thumb.jpg
 tags: [harness, devops, ci-cd, career]
 ---
 
