@@ -3,6 +3,9 @@ layout: post
 title: "Résumé as code"
 subtitle: "One JSON file, every format you'll ever need"
 author: "Christopher Black"
+cover-img: /assets/img/resume-cover.jpg
+thumbnail-img: /assets/img/resume-thumb.jpg
+share-img: /assets/img/resume-cover.jpg
 tags: [json-resume, json, open-source, automation, career]
 ---
 
