@@ -3,6 +3,7 @@ layout: post
 title: "A battlefield promotion"
 subtitle: "From solutions engineer to manager, overnight"
 author: "Christopher Black"
+thumbnail-img: /assets/img/battlefield-thumb.jpg
 tags: [leadership, career, pre-sales]
 ---
 
