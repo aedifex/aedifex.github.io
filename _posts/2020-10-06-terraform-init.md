@@ -5,9 +5,8 @@ subtitle: Part 1/3
 author: "Christopher Black"
 thumbnail-img: /assets/img/terraform-init-thumb.jpg
 tags: [programming, inspiration, infrastructure, devops]
+excerpt: "This is the first entry (init) in a three-part series on one of my favorite tools - Terraform. It's no secret, I'm a huge fan of Terraform and Hashicorp technologies in general."
 ---
-
-# $ terraform init
 
 <blockquote>The terraform init command is used to initialize a working directory containing Terraform configuration files. This is the first command that should be run after writing a new Terraform configuration or cloning an existing one from version control. It is safe to run this command multiple times.</blockquote>
 
